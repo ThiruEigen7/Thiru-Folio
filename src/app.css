@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #app, main {
+    background-color: #000000 !important;
+    color: white !important;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+  }
+  
+  * {
+    box-sizing: border-box;
+  }
+}
+
+/* Force black background on all elements that might interfere */
+body, html, main, section, div {
+  background-color: #000000 !important;
+}
+
+/* Override any Svelte specific backgrounds */
+:global(body) {
+  background-color: #000000 !important;
+}
+
+:global(main) {
+  background-color: #000000 !important;
+}
